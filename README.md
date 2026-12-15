@@ -14,6 +14,7 @@
   <a href="https://www.youtube.com/@0xCAFE_lab">▶️ YouTube</a> ·
   <a href="https://www.0xcafe.es/recursos/python-tutor/">🐍 Python Tutor</a>
 </p>
+
 ## ¿Qué hay aquí?
 
 Un repositorio, una carpeta por tutorial. Cada carpeta contiene los
