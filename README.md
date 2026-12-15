@@ -1,9 +1,19 @@
-# Ejercicios 0xCAFE ☕
+<p align="center">
+  <img src="assets/logo-0xcafe.png" alt="Logo de 0xCAFE" width="160">
+</p>
 
-Soluciones de los ejercicios de los tutoriales del canal de YouTube
-[0xCAFE](https://www.0xcafe.es): informática explicada en una pizarra
-dibujada a mano, para personas que parten de cero.
+<h1 align="center">Ejercicios 0xCAFE ☕</h1>
 
+<p align="center">
+  Soluciones de los ejercicios de los tutoriales del canal 0xCAFE:<br>
+  informática explicada en una pizarra dibujada a mano.
+</p>
+
+<p align="center">
+  <a href="https://www.0xcafe.es">🌐 Web</a> ·
+  <a href="https://www.youtube.com/@0xCAFE_lab">▶️ YouTube</a> ·
+  <a href="https://www.0xcafe.es/recursos/python-tutor/">🐍 Python Tutor</a>
+</p>
 ## ¿Qué hay aquí?
 
 Un repositorio, una carpeta por tutorial. Cada carpeta contiene los
