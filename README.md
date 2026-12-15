@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo-0xcafe.png" alt="Logo de 0xCAFE" width="160">
+  <img src="assets/logo-0xcafe.png" alt="Logo de 0xCAFE" width="100%">
 </p>
 
 <h1 align="center">Ejercicios 0xCAFE ☕</h1>
